@@ -2,6 +2,8 @@
 
 *A mathematical introduction + code walkthrough for estimating the return on marketing spend in PyMC.*
 
+[Open the Jupyter workshop](bayesian_mmm_workshop.ipynb) for the walkthrough, saved plots and results, and exercises. The example uses simulated weekly revenue and channel spend.
+
 Suppose you have $6000 to spend on marketing every week. You have three options: Google, Facebook, and YouTube. How do you distribute this money? A seemingly simple question, but what data would you actually need to answer it?
 
 Say we have weekly spend on each platform and total revenue. We could regress revenue on spend and interpret the coefficients as returns. But spending twice as much does not necessarily generate twice as much revenue. An ad I see today might lead to a purchase next week. And what if we spend more precisely when customers are already more likely to buy?
